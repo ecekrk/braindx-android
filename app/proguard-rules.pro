@@ -1,0 +1,3 @@
+-keep class com.braindx.app.data.model.** { *; }
+-keep class org.tensorflow.** { *; }
+-dontwarn org.tensorflow.**
